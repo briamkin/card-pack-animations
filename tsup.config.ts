@@ -8,14 +8,14 @@ export default defineConfig([
     dts: true,
     sourcemap: true,
     clean: true,
-    external: ['react', 'react-dom', 'gsap', 'three', '@react-three/fiber', '@react-three/drei'],
+    external: ['react', 'react-dom', 'gsap'],
   },
   {
     entry: { 'react/index': 'src/react/index.ts' },
     format: ['esm', 'cjs'],
     dts: true,
     sourcemap: true,
-    external: ['react', 'react-dom', 'gsap', 'three', '@react-three/fiber', '@react-three/drei', 'card-pack-animations'],
+    external: ['react', 'react-dom', 'gsap', 'card-pack-animations'],
     onSuccess: async () => {
       copyFileSync('src/react/styles.css', 'dist/styles.css');
     },

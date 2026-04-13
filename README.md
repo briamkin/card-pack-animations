@@ -5,10 +5,8 @@ Interactive card pack opening animations for web apps. Framework-agnostic core w
 ## Features
 
 - **PackRip** — 3D slice-based pack with tab-rip animation (GSAP)
-- **PackTwist** — Escalating twist with WebGL lightning bolts (GSAP + raw WebGL)
 - **PackCSS** — CSS-only phase renderer with shimmer, lightning SVGs, burst particles
-- **PackWebGL** — Three.js phase renderer with 3D pack mesh, orbiting lights, particle burst
-- **Framework-agnostic core** — use `createRipTimeline()` / `createTwistTimeline()` with any framework
+- **Framework-agnostic core** — use `createRipTimeline()` with any framework
 - **Customizable colors** — full `PackColorScheme` for theming
 
 ## Install
@@ -20,11 +18,6 @@ npm install card-pack-animations gsap
 For React components:
 ```bash
 npm install card-pack-animations gsap react react-dom
-```
-
-For the WebGL renderer (optional):
-```bash
-npm install @react-three/fiber @react-three/drei three
 ```
 
 ## Quick Start — React
@@ -86,17 +79,8 @@ Simple pack rip — idle sway, click/tap to rip, auto-rips after delay.
 | `logoEmoji` | `string` | '🃏' | Fallback emoji |
 | `packName` | `string` | — | Text label on pack face |
 
-### PackTwist
-Premium pack twist with escalating rotation and WebGL lightning.
-
-| Prop | Type | Default | Description |
-|------|------|---------|-------------|
-| `tier` | `'rare' \| 'premium'` | required | Controls speed (rare = 0.75x) |
-| `onComplete` | `() => void` | required | Called when animation finishes |
-| `colors` | `PackColorScheme` | purple | Color palette |
-
 ### PackOpeningAnimation
-Phase orchestrator — wraps a renderer (PackCSS or PackWebGL).
+Phase orchestrator — wraps a renderer (PackCSS).
 
 ```tsx
 import { PackOpeningAnimation, PackCSS } from 'card-pack-animations/react';
