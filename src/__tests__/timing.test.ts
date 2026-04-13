@@ -21,7 +21,7 @@ describe('PACK_COLORS', () => {
     for (const tier of Object.values(PACK_COLORS)) {
       for (const key of keys) {
         expect(tier).toHaveProperty(key);
-        expect(typeof (tier as Record<string, string>)[key]).toBe('string');
+        expect(typeof (tier as unknown as Record<string, string>)[key]).toBe('string');
       }
     }
   });

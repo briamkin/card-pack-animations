@@ -12,3 +12,7 @@ export {
   getPouch, getSliceTransform,
   type SliceTransform,
 } from './sliceGeometry';
+export { createRipTimeline, type RipElements, type RipOptions, type RipController } from './ripTimeline';
+export { createTwistTimeline, type TwistElements, type TwistOptions, type TwistController } from './twistTimeline';
+export { LIGHTNING_VERT, LIGHTNING_FRAG, initLightningGL, type LightningController, type LightningOptions } from './lightning';
+export { createPhaseOrchestrator, type PhaseCallbacks, type PhaseController } from './phaseOrchestrator';
