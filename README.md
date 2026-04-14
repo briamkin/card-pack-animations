@@ -2,6 +2,8 @@
 
 Interactive card pack opening animations for web apps. Framework-agnostic core with React convenience wrappers.
 
+**[Live Demo](https://briamkin.github.io/card-pack-animations/)**
+
 ## Features
 
 - **PackRip** — 3D slice-based pack with tab-rip animation (GSAP)
