@@ -5,8 +5,9 @@ Interactive card pack opening animations for web apps. Framework-agnostic core w
 ## Features
 
 - **PackRip** — 3D slice-based pack with tab-rip animation (GSAP)
+- **PackTwist** — Escalating twist with lightning bolt explosion (GSAP + raw WebGL shader)
 - **PackCSS** — CSS-only phase renderer with shimmer, lightning SVGs, burst particles
-- **Framework-agnostic core** — use `createRipTimeline()` with any framework
+- **Framework-agnostic core** — use `createRipTimeline()` / `createTwistTimeline()` with any framework
 - **Customizable colors** — full `PackColorScheme` for theming
 
 ## Install
@@ -78,6 +79,15 @@ Simple pack rip — idle sway, click/tap to rip, auto-rips after delay.
 | `logoUrl` | `string` | — | Pack face image URL |
 | `logoEmoji` | `string` | '🃏' | Fallback emoji |
 | `packName` | `string` | — | Text label on pack face |
+
+### PackTwist
+Premium pack twist with escalating rotation and WebGL lightning explosion.
+
+| Prop | Type | Default | Description |
+|------|------|---------|-------------|
+| `tier` | `'rare' \| 'premium'` | required | Controls speed (rare = 0.75x) |
+| `onComplete` | `() => void` | required | Called when animation finishes |
+| `colors` | `PackColorScheme` | purple | Color palette |
 
 ### PackOpeningAnimation
 Phase orchestrator — wraps a renderer (PackCSS).
