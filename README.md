@@ -8,7 +8,6 @@ Interactive card pack opening animations for web apps. Framework-agnostic core w
 
 - **PackRip** — 3D slice-based pack with tab-rip animation (GSAP)
 - **PackTwist** — Escalating twist with lightning bolt explosion (GSAP + raw WebGL shader)
-- **PackCSS** — CSS-only phase renderer with shimmer, lightning SVGs, burst particles
 - **Framework-agnostic core** — use `createRipTimeline()` / `createTwistTimeline()` with any framework
 - **Customizable colors** — full `PackColorScheme` for theming
 
@@ -27,7 +26,6 @@ npm install card-pack-animations gsap react react-dom
 
 ```tsx
 import { PackRip, PACK_COLORS } from 'card-pack-animations/react';
-import 'card-pack-animations/styles.css';
 
 function App() {
   return (
@@ -90,20 +88,9 @@ Premium pack twist with escalating rotation and WebGL lightning explosion.
 | `tier` | `'rare' \| 'premium'` | required | Controls speed (rare = 0.75x) |
 | `onComplete` | `() => void` | required | Called when animation finishes |
 | `colors` | `PackColorScheme` | purple | Color palette |
-
-### PackOpeningAnimation
-Phase orchestrator — wraps a renderer (PackCSS).
-
-```tsx
-import { PackOpeningAnimation, PackCSS } from 'card-pack-animations/react';
-
-<PackOpeningAnimation
-  tier="rare"
-  pack={{ name: 'Booster Pack', logoEmoji: '⚡' }}
-  onComplete={() => setRevealed(true)}
-  renderer={(props) => <PackCSS {...props} />}
-/>
-```
+| `logoUrl` | `string` | — | Pack face image URL |
+| `logoEmoji` | `string` | '⚡' | Fallback emoji |
+| `packName` | `string` | — | Text label on pack face |
 
 ## Color Customization
 

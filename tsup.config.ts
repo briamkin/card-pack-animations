@@ -1,5 +1,4 @@
 import { defineConfig } from 'tsup';
-import { copyFileSync } from 'fs';
 
 export default defineConfig([
   {
@@ -16,8 +15,5 @@ export default defineConfig([
     dts: true,
     sourcemap: true,
     external: ['react', 'react-dom', 'gsap', 'card-pack-animations'],
-    onSuccess: async () => {
-      copyFileSync('src/react/styles.css', 'dist/styles.css');
-    },
   },
 ]);
